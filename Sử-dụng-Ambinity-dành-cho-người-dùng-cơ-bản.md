@@ -1,0 +1,11 @@
+ - Sau khi cài đặt Ambinity theo hướng dẫn dành cho "MacOs" và "Windows", người dùng có thể truy cập vào Ambinity bằng 2 cách
+    - Mở Quick Access Menu bằng biểu tượng Ambinity ở System Tray (Windows) hoặc Status Bar (Mac Os)
+    - Chọn vào biểu tượng Home ở Quick Access để truy cập cửa sổ với các tính năng đầy đủ
+  - Quick Access là một giao diện điều khiển thu gọn của Ambinitty nhằm tối giản hoá các bước điều khiển
+    - Toàn bộ Quick Access là một bảng các phím tắt có thể thay đổi đối tượng ( ở đây là các profile)
+    - Để kích hoạt một hiệu ứng ( chẳng hạn Ambilight) người dùng sẽ click vào phím tắt được gán của hiệu ứng đó, ngay sau đó hiệu ứng sẽ được kích hoạt
+    - Để sửa hiệu ứng( profile) cho một phím tắt, click vào biểu tượng mũi tên bên cạnh mỗi phím tắt và chọn hiệu ứng cũng như icon
+    - Để tắt LED, người dùng có thể nhấn lại vào phím tắt đang chạy một lần nữa ( có thể xem như phím tắt là một công tắc nhấn nhả ( Toggle Button)
+    - Để tăng giảm độ sáng, điều chỉnh thanh trượt ở bên dưới, độ sáng này áp dụng lên toàn bộ các thiết bị và riêng biệt cho từng profile
+    - Để tắt LED cho từng thiết bị độc lập, Nhấn vào nút "Show Device" ở góc trên bên phải, sau đó tắt hoặc bật từng thiết bị riêng biệt
+    - Bên dưới Quick Access là các phím tắt nhanh cho menu cũng như là nút thoát hoàn toàn ứng dụng
