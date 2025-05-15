@@ -1,10 +1,10 @@
-### Sau khi cài đặt Ambinity theo hướng dẫn dành cho "MacOs" và "Windows", người dùng có thể truy cập vào Ambinity bằng 2 cách
+* Sau khi cài đặt Ambinity theo hướng dẫn dành cho "MacOs" và "Windows", người dùng có thể truy cập vào Ambinity bằng 2 cách
      Mở Quick Access Menu bằng biểu tượng Ambinity ở System Tray (Windows) hoặc Status Bar (Mac Os)
      Chọn vào biểu tượng Home ở Quick Access để truy cập cửa sổ với các tính năng đầy đủ
 
 ![Screenshot 2025-05-15 at 17 18 35](https://github.com/user-attachments/assets/0d727cca-6098-4f77-9d01-d7780317873f)
 
-### Quick Access là một giao diện điều khiển thu gọn của Ambinitty nhằm tối giản hoá các bước điều khiển
+* Quick Access là một giao diện điều khiển thu gọn của Ambinitty nhằm tối giản hoá các bước điều khiển
      Toàn bộ Quick Access là một bảng các phím tắt có thể thay đổi đối tượng ( ở đây là các profile)
 
 ![Screenshot 2025-05-15 at 17 19 05](https://github.com/user-attachments/assets/1711ac11-4c28-464f-bb5e-2dbb775f083c)
