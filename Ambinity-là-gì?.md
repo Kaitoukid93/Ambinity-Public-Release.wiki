@@ -1,4 +1,4 @@
-- Ambinity là một ứng dụng đa nền tảng với một chức năng duy nhất là điều khiển các thiết bị có sử dụng đèn LED (RGB, ARGB) của Ambino và bên thứ 3 nếu có hỗ trợ ( xem phần "OpenRGB" )
+Ambinity là một ứng dụng đa nền tảng với một chức năng duy nhất là điều khiển các thiết bị có sử dụng đèn LED (RGB, ARGB) của Ambino và bên thứ 3 nếu có hỗ trợ ( xem phần "OpenRGB" )
 
 
 
@@ -6,4 +6,4 @@
 
 
 
-- Ambinity được viết trên C# và có hỗ trợ native cho Apple Silicon, ứng dụng sẽ chạy trong nền để tính toán và xử lý các hiệu ứng sau đó truyền dữ liệu qua cổng USB hoặc WiFi UDP ( sẽ hỗ trợ ở bản Ambino Basic-W)
+Ambinity được viết trên C# và có hỗ trợ native cho Apple Silicon, ứng dụng sẽ chạy trong nền để tính toán và xử lý các hiệu ứng sau đó truyền dữ liệu qua cổng USB hoặc WiFi UDP ( sẽ hỗ trợ ở bản Ambino Basic-W)
